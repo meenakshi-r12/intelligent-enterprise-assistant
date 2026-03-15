@@ -1,0 +1,258 @@
+---
+
+## Problem Title
+
+**Intelligent Enterprise Assistant: Enhancing Organizational Efficiency through AI-driven Chatbot Integration**
+
+## Problem ID
+
+**SIH1706**
+
+---
+
+# 1. Overview of the Problem
+
+The goal of this project is to **develop an AI-powered chatbot** that can assist employees in a large **public sector organization** by answering their queries automatically.
+
+The chatbot should use **Artificial Intelligence, Deep Learning, and Natural Language Processing (NLP)** to understand employee questions and provide accurate responses.
+
+It acts as a **virtual enterprise assistant** that reduces manual work for departments like **HR, IT support, and administration**.
+
+---
+
+# 2. Main Objectives
+
+The chatbot should:
+
+1. **Understand employee questions**
+2. **Provide correct answers automatically**
+3. **Process uploaded documents**
+4. **Summarize or extract information from documents**
+5. **Support multiple users simultaneously**
+6. **Maintain security with Two-Factor Authentication**
+7. **Filter inappropriate language**
+
+---
+
+# 3. Key Features Required
+
+## 1. AI-Based Chatbot
+
+The chatbot should use **Deep Learning and NLP** to understand natural language queries.
+
+Example employee questions:
+
+* "What is the leave policy?"
+* "How do I reset my office email password?"
+* "When is the next company event?"
+
+Technologies that can be used:
+
+* Python
+* TensorFlow / PyTorch
+* NLP libraries
+* LLM APIs
+* Chatbot frameworks
+
+---
+
+## 2. Knowledge Areas the Chatbot Should Handle
+
+### HR Policies
+
+Examples:
+
+* Leave policy
+* Work from home rules
+* Salary structure
+* Employee benefits
+
+### IT Support
+
+Examples:
+
+* Password reset
+* Email configuration
+* VPN access
+* Software installation
+
+### Company Events
+
+Examples:
+
+* Holiday list
+* Training sessions
+* Meetings
+* Internal events
+
+Students can use **sample HR and IT documents from the internet** for demonstration.
+
+---
+
+# 4. Document Processing Capability
+
+The chatbot must allow employees to **upload documents** and then:
+
+### 1. Summarize the document
+
+Example:
+
+Employee uploads an **8–10 page HR document**.
+
+Chatbot response:
+
+> “This document explains leave policy, employee benefits, and attendance rules.”
+
+---
+
+### 2. Extract important information
+
+Example:
+
+User asks:
+
+> “What is the maternity leave duration?”
+
+Chatbot extracts the answer from the uploaded document.
+
+Possible technologies:
+
+* PDF text extraction
+* NLP summarization models
+* Keyword extraction
+
+---
+
+# 5. Multi-User Support
+
+The system must support **at least 5 users simultaneously**.
+
+Requirements:
+
+* Parallel query handling
+* Scalable backend architecture
+
+Possible solutions:
+
+* FastAPI / Flask backend
+* Cloud deployment
+* Asynchronous processing
+
+---
+
+# 6. Response Time Requirement
+
+The chatbot should respond within:
+
+**Maximum response time: 5 seconds**
+
+Except in cases like:
+
+* Internet issues
+* Server downtime
+
+Optimization methods:
+
+* Efficient model loading
+* Caching answers
+* Lightweight NLP models
+
+---
+
+# 7. Security – Two Factor Authentication (2FA)
+
+The chatbot must include **email-based 2FA**.
+
+Login process example:
+
+1. User enters email and password
+2. System sends **OTP to email**
+3. User enters OTP
+4. Access granted
+
+Purpose:
+
+* Prevent unauthorized access
+* Protect organizational data
+
+---
+
+# 8. Bad Language Filtering
+
+The chatbot should detect and block **offensive or abusive language**.
+
+Example:
+
+User input:
+
+> “You stupid bot!”
+
+Chatbot response:
+
+> “Please use respectful language while interacting with the system.”
+
+Implementation:
+
+* Maintain a **dictionary of banned words**
+* Filter before processing query
+
+---
+
+# 9. Document Requirement for Demo
+
+For demonstration:
+
+Use **8–10 page documents**, such as:
+
+* HR policy PDF
+* IT support manual
+* Company handbook
+
+The chatbot should:
+
+* Read the document
+* Summarize it
+* Extract answers
+
+---
+
+# 10. Expected Output System
+
+Final system should include:
+
+* Chat interface
+* AI chatbot backend
+* Document upload module
+* Summarization engine
+* Keyword extraction
+* 2FA authentication
+* Multi-user handling
+* Bad language filter
+
+---
+
+# 11. Example System Architecture
+
+User → Web Interface → Authentication (2FA) → Chatbot Engine → NLP Model → Knowledge Base / Documents → Response
+
+Components:
+
+* Frontend (React / HTML)
+* Backend (Python)
+* NLP model
+* Database
+* Document processing module
+
+---
+
+# 12. 3-Minute Video Requirement
+
+For the hackathon submission you must explain:
+
+1. Problem understanding
+2. Proposed solution
+3. Key technologies
+4. System architecture
+5. Demo of chatbot features
+
+---
